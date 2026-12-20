@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="uk" data-l="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Kseniia Kosarchyn — Portfolio</title>
+<meta name="claude:search" content="Bilingual (Ukrainian and English) one-page portfolio of a graphic designer and art restorer. Visitors scroll through a UI/UX dashboard case study, graphic design and illustration projects with mockups, then before-and-after photos of restored icons and paintings, and contact details. White page with teal accents and a dark band for the restoration section; a UA/EN switch sits in the header.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Montserrat:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121413);--ink:light-dark(#161817,#eceeed);--mut:light-dark(#5d6461,#a3aaa7);--line:light-dark(#e3e6e4,#2a2f2d);--tile:light-dark(#f1f3f2,#1c201e);--acc:light-dark(#5b7565,#7f9a8a);--deep:#17150f;--gold:#d7b46a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Montserrat,Inter,sans-serif;font-weight:600;line-height:1.08;margin:0}
+a{color:var(--acc)}img{display:block;max-width:100%}
+.wrap{max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+html[data-l=uk] .e,html[data-l=en] .u{display:none}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:20px;height:60px}
+.logo{font:500 15px Montserrat,Inter,sans-serif;color:var(--ink);text-decoration:none;white-space:nowrap}
+nav{display:flex;gap:18px;margin-left:auto;overflow-x:auto}
+nav a{color:var(--ink);text-decoration:none;font-weight:500;white-space:nowrap;padding:10px 0}
+nav a:hover{color:var(--acc)}
+.lang{display:flex;border:1px solid var(--line);border-radius:99px;padding:3px;flex:none}
+.lang button{font:700 13px Inter,sans-serif;border:0;background:none;color:var(--mut);border-radius:99px;padding:0 12px;height:34px;cursor:pointer;min-width:44px}
+.lang button[aria-pressed=true]{background:var(--acc);color:#fff}
+.lang button:focus-visible,nav a:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+@media(max-width:700px){nav{display:none}.lang{margin-left:auto}}
+</style>
+<header><div class="wrap">
+  <a class="logo" href="#top"><span class="u">Ксенія Косарчин</span><span class="e">Kseniia Kosarchyn</span></a>
+  <nav>
+    <a href="#about"><span class="u">Про мене</span><span class="e">About</span></a>
+    <a href="#uiux">UI/UX</a>
+    <a href="#graphics"><span class="u">Графіка</span><span class="e">Graphics</span></a>
+    <a href="#restoration"><span class="u">Реставрація</span><span class="e">Restoration</span></a>
+    <a href="#contacts"><span class="u">Контакти</span><span class="e">Contact</span></a>
+  </nav>
+  <div class="lang" role="group" aria-label="Language"><button id="b-uk" aria-pressed="true">UA</button><button id="b-en" aria-pressed="false">EN</button></div>
+</div></header>
+
+<style>
+.hero{padding:clamp(32px,6vw,72px) 0 clamp(40px,6vw,80px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,5vw,64px);align-items:center}
+.hero h1{font-size:clamp(36px,6vw,64px);font-weight:500;letter-spacing:-.02em}
+.role{font-size:clamp(18px,2vw,22px);margin:18px 0 0;max-width:30ch}
+.role b{color:var(--acc);font-weight:700}
+.hero p.lead{color:var(--mut);max-width:52ch;margin:18px 0 26px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;height:46px;padding:0 22px;border-radius:99px;background:var(--acc);color:#fff;text-decoration:none;font-weight:700}
+.btn.o{background:none;color:var(--ink);border:1px solid var(--line)}
+.mosaic{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:10px;height:clamp(340px,46vw,560px)}
+.mosaic img{width:100%;height:100%;object-fit:cover;border-radius:6px}
+.mosaic img:first-child{grid-row:span 2;object-position:50% 20%}
+@media(max-width:820px){.hero .wrap{grid-template-columns:1fr}.mosaic{height:min(110vw,480px)}}
+</style>
+<section class="hero" id="top"><div class="wrap">
+  <div>
+    <h1><span class="u">Ксенія<br>Косарчин</span><span class="e">Kseniia<br>Kosarchyn</span></h1>
+    <p class="role"><span class="u"><b>UI/UX</b> · графічний дизайн · прикладне мистецтво. Львів</span><span class="e"><b>UI/UX</b> · graphic design · applied arts. Lviv, Ukraine</span></p>
+    <p class="lead"><span class="u">Художня освіта і практика в реставрації культурної спадщини. Створюю логотипи, пакування, ілюстрації та візерунки, розвиваюся в UI/UX-дизайні.</span><span class="e">Fine arts education and hands-on experience in cultural heritage restoration. I design logos, packaging, illustrations and patterns, and I’m growing into UI/UX design.</span></p>
+    <div class="btns">
+      <a class="btn" href="#graphics"><span class="u">Дивитися роботи</span><span class="e">View work</span></a>
+      <a class="btn o" href="#contacts"><span class="u">Контакти</span><span class="e">Contact</span></a>
+    </div>
+  </div>
+  <div class="mosaic">
+    <img src="img/icon_green.jpg" alt="">
+    <img src="img/iso_dark.jpg" alt="">
+    <img src="img/revenge_bag.jpg" alt="" style="object-position:50% 70%">
+  </div>
+</div></section>
+
+<style>
+.about{border-top:1px solid var(--line);padding:clamp(40px,6vw,72px) 0}
+.about .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(24px,5vw,64px)}
+.about h2{font-size:clamp(28px,3.4vw,40px)}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:28px 40px}
+.cols h3{font:700 13px Inter,sans-serif;color:var(--acc);margin:0 0 8px}
+.cols p{margin:0 0 10px}.cols small{color:var(--mut);font-size:14px;display:block}
+@media(max-width:820px){.about .wrap{grid-template-columns:1fr}}
+</style>
+<section class="about" id="about"><div class="wrap">
+  <h2><span class="u">Про мене</span><span class="e">About</span></h2>
+  <div class="cols">
+    <div>
+      <h3><span class="u">Досвід</span><span class="e">Experience</span></h3>
+      <p><span class="u">Реставраторка творів мистецтва, приватна реставраційна майстерня</span><span class="e">Art restorer, private restoration workshop</span><small><span class="u">2023 — дотепер</span><span class="e">2023 — present</span></small></p>
+      <p><span class="u">Дизайн-проєкти: логотипи, пакування, ілюстрації</span><span class="e">Design projects: logos, packaging, illustration</span><small><span class="u">2022 — дотепер</span><span class="e">2022 — present</span></small></p>
+    </div>
+    <div>
+      <h3><span class="u">Освіта</span><span class="e">Education</span></h3>
+      <p><span class="u">НУ «Львівська політехніка», магістратура, реставрація творів мистецтва</span><span class="e">Lviv Polytechnic National University, Master’s in Art Restoration</span><small>2025 — 2027</small></p>
+      <p><span class="u">Львівський фаховий коледж ДУМ ім. І. Труша, бакалавр і молодший спеціаліст</span><span class="e">Ivan Trush Lviv College of Decorative and Fine Arts, Bachelor’s and Junior Specialist</span><small>2019 — 2025</small></p>
+    </div>
+    <div>
+      <h3><span class="u">Інструменти</span><span class="e">Tools</span></h3>
+      <p>Figma, Adobe Illustrator, Adobe Photoshop, Procreate, Blender</p>
+      <h3 style="margin-top:18px"><span class="u">Мови</span><span class="e">Languages</span></h3>
+      <p><span class="u">Українська, англійська (B1)</span><span class="e">Ukrainian (native), English (B1)</span></p>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.ux{background:#0e1011;color:#eef1f1;padding:clamp(48px,7vw,96px) 0}
+.ux .kick{display:flex;align-items:center;gap:10px;color:#3cc3c9;font-weight:700;font-size:15px;margin:0 0 14px}
+.ux .kick i{width:10px;height:10px;border-radius:99px;background:#008B92;display:block}
+.ux h2{font-size:clamp(36px,5.4vw,64px)}
+.ux .lead{color:#a9b3b3;max-width:56ch;margin:16px 0 0;font-size:17px}
+.stage{position:relative;margin-top:clamp(28px,4vw,48px);padding-right:clamp(40px,9vw,120px)}
+.stage figure{margin:0;cursor:zoom-in}
+.stage .desk img{width:100%;height:auto;border-radius:12px;box-shadow:0 30px 80px rgba(0,0,0,.55)}
+.stage .mob{position:absolute;right:0;bottom:-6%;width:clamp(110px,22%,250px)}
+.stage .mob img{width:100%;height:auto;filter:drop-shadow(0 24px 40px rgba(0,0,0,.6))}
+.stage.flip{padding-right:0;padding-left:clamp(40px,9vw,120px);margin-top:clamp(56px,8vw,96px)}
+.stage.flip .mob{right:auto;left:0}
+.stage.flip .desk figcaption{text-align:right}
+.ux figcaption{font-size:13px;color:#8d9898;margin-top:10px}
+.stage .mob figcaption{display:none}
+.uxinfo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:28px 40px;margin-top:clamp(56px,8vw,88px);border-top:1px solid #253030;padding-top:clamp(28px,4vw,40px)}
+.uxinfo h3{font:700 13px Inter,sans-serif;color:#3cc3c9;margin:0 0 10px}
+.uxinfo p{margin:0;color:#d9dede}
+.ux .meta li{background:#161a1b;border-color:#2b3435;color:#eef1f1}
+.ux .meta li.k{background:#008B92;border-color:#008B92;color:#fff}
+.sw{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px}
+.sw div{display:flex;align-items:center;gap:8px;font-size:13px;color:#a9b3b3}
+.sw b{width:28px;height:28px;border-radius:8px;display:block;border:1px solid #2b3435}
+.uxl{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.uxl a{display:inline-flex;align-items:center;height:46px;padding:0 22px;border-radius:99px;background:#008B92;color:#fff;text-decoration:none;font-weight:700}
+.uxl a.o{background:none;border:1px solid #2b3435;color:#eef1f1}
+.uxl a:focus-visible{outline:2px solid #3cc3c9;outline-offset:2px}
+.uxp{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:14px}
+.uxp b{font-weight:700;color:#a9b3b3;margin-right:4px}
+.uxp a{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:99px;background:#008B92;color:#fff;text-decoration:none;font-weight:700;font-size:15px}
+.uxp a:focus-visible{outline:2px solid #3cc3c9;outline-offset:2px}
+.uxnote{color:#8d9898;font-size:14px;margin:10px 0 0}
+</style>
+<section class="ux" id="uiux"><div class="wrap">
+  <p class="kick"><i></i><span class="u">UI/UX · навчальний концепт у розвитку</span><span class="e">UI/UX · learning concept, in progress</span></p>
+  <h2>MindTrace</h2>
+  <p class="lead"><span class="u">Дашборд для авторів, які продають свої навчальні матеріали: заробіток, завантаження, гаманець і останні дії в одному місці. Десктоп і мобільна версія, світла й темна теми.</span><span class="e">A dashboard for creators who sell their study materials: earnings, downloads, wallet and recent activity in one place. Desktop and mobile, light and dark themes.</span></p>
+  <p class="uxnote" style="color:#d9dede;font-size:15px;margin-top:14px"><span class="u">Проєкт ще не завершено: я продовжую його доопрацьовувати.</span><span class="e">This project isn’t finished yet: I’m still working on it.</span></p>
+  <div class="uxl"><a class="o" href="https://www.figma.com/design/rvo03DWWEUVYeg1I3s11nb/Mindtrace?node-id=0-1&amp;t=elde8hBff52rcRgw-1"><span class="u">Файл у Figma →</span><span class="e">Figma file →</span></a></div>
+  <div class="uxp"><b><span class="u">Прототип:</span><span class="e">Prototype:</span></b><a href="https://www.figma.com/proto/rvo03DWWEUVYeg1I3s11nb/Mindtrace?node-id=121-2521&amp;viewport=40%2C792%2C0.25&amp;t=NW7fI9APLSBdlCmD-1&amp;scaling=contain&amp;content-scaling=fixed&amp;starting-point-node-id=98%3A476&amp;page-id=0%3A1"><span class="u">Десктоп · темна</span><span class="e">Desktop · dark</span></a><a href="https://www.figma.com/proto/rvo03DWWEUVYeg1I3s11nb/Mindtrace?node-id=1-2&amp;viewport=40%2C792%2C0.25&amp;t=NW7fI9APLSBdlCmD-1&amp;scaling=contain&amp;content-scaling=fixed&amp;starting-point-node-id=98%3A476&amp;page-id=0%3A1"><span class="u">Десктоп · світла</span><span class="e">Desktop · light</span></a><a href="https://www.figma.com/proto/rvo03DWWEUVYeg1I3s11nb/Mindtrace?node-id=98-476&amp;viewport=823%2C736%2C0.4&amp;t=RBOU1IJjiXbS4el5-1&amp;scaling=scale-down&amp;content-scaling=fixed&amp;starting-point-node-id=98%3A476&amp;page-id=87%3A1997"><span class="u">Мобільна · світла</span><span class="e">Mobile · light</span></a><a href="https://www.figma.com/proto/rvo03DWWEUVYeg1I3s11nb/Mindtrace?node-id=121-2689&amp;viewport=823%2C736%2C0.4&amp;t=RBOU1IJjiXbS4el5-1&amp;scaling=scale-down&amp;content-scaling=fixed&amp;starting-point-node-id=98%3A476&amp;page-id=87%3A1997"><span class="u">Мобільна · темна</span><span class="e">Mobile · dark</span></a></div>
+  <p class="uxnote"><span class="u">Інтерактив: згортання й розгортання бічного меню, прокрутка мобільної версії.</span><span class="e">Interactions: collapsing and expanding the sidebar, scrolling the mobile version.</span></p>
+
+  <div class="stage">
+    <figure class="desk" data-k="mt_desk_light"><img src="img/mt_desk_light.jpg" width="1800" height="1280" alt="MindTrace desktop, light theme"><figcaption><span class="u">Десктоп, світла тема</span><span class="e">Desktop, light theme</span></figcaption></figure>
+    <figure class="mob" data-k="mt_mob_light"><img src="img/mt_mob_light.webp" width="659" height="1359" alt="MindTrace mobile, light theme"><figcaption><span class="u">Мобільна версія, світла тема</span><span class="e">Mobile, light theme</span></figcaption></figure>
+  </div>
+  <div class="stage flip">
+    <figure class="desk" data-k="mt_desk_dark"><img src="img/mt_desk_dark.jpg" width="1800" height="1280" alt="MindTrace desktop, dark theme"><figcaption><span class="u">Десктоп, темна тема</span><span class="e">Desktop, dark theme</span></figcaption></figure>
+    <figure class="mob" data-k="mt_mob_dark"><img src="img/mt_mob_dark.webp" width="659" height="1359" alt="MindTrace mobile, dark theme"><figcaption><span class="u">Мобільна версія, темна тема</span><span class="e">Mobile, dark theme</span></figcaption></figure>
+  </div>
+
+  <div class="uxinfo">
+    <div>
+      <h3><span class="u">Задача</span><span class="e">Brief</span></h3>
+      <p><span class="u">Навчальний бриф: автор, який продає лабораторні звіти чи підготовку до іспитів, має одразу бачити, скільки заробив, що завантажують і що відбулося за день.</span><span class="e">Learning brief: a creator who sells lab reports or exam prep should see at a glance what they earned, what gets downloaded and what happened today.</span></p>
+    </div>
+    <div>
+      <h3><span class="u">Моя роль</span><span class="e">My role</span></h3>
+      <p><span class="u">Ідея та бриф — з курсу. Назву, логотип і фірмові кольори MindTrace я придумала сама. Екрани зібрала самостійно, орієнтуючись на референс фінального вигляду: дві теми, десктоп, мобільна версія та прототип.</span><span class="e">The idea and brief came from a course. I came up with the MindTrace name, logo and brand colours myself, and built the screens on my own from a reference of the final look: two themes, desktop, mobile and a prototype.</span></p>
+    </div>
+    <div>
+      <h3><span class="u">Як зроблено</span><span class="e">How it’s built</span></h3>
+      <ul class="meta"><li class="k">Figma</li><li>Auto layout</li><li><span class="u">Компоненти</span><span class="e">Components</span></li><li><span class="u">Прототип</span><span class="e">Prototype</span></li></ul>
+      <p><span class="u">Екрани побудовано на автолейаутах і компонентах за базовими принципами UI-дизайну, фірмові кольори оформлено як стилі.</span><span class="e">Screens are built with auto layout and components following core UI principles; brand colours are set up as styles.</span></p>
+      <div class="sw"><div><b style="background:#008B92"></b>#008B92</div><div><b style="background:#D9D9D9"></b>#D9D9D9</div><div><b style="background:#667185"></b>#667185</div><div><b style="background:#000000"></b>#000000</div></div>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.sec-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 40px;margin-bottom:clamp(28px,4vw,48px)}
+.sec-head h2{font-size:clamp(32px,4.4vw,52px)}
+.sec-head p{max-width:52ch;margin:0;color:var(--mut)}
+.graphics{background:var(--tile);padding:clamp(48px,7vw,96px) 0}
+.proj{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.6fr);gap:clamp(20px,4vw,48px);padding:clamp(28px,4vw,44px) 0;border-top:1px solid var(--line)}
+.proj h3{font-size:clamp(20px,2.2vw,26px);margin-bottom:12px}
+.proj p{margin:0 0 12px}
+.meta{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px;padding:0;list-style:none}
+.meta li{font-size:13px;font-weight:700;padding:4px 10px;border-radius:99px;background:var(--bg);border:1px solid var(--line)}
+.meta li.k{background:var(--acc);border-color:var(--acc);color:#fff}
+.note{font-size:13px;color:var(--mut)}
+.gal{display:flex;gap:10px;align-items:flex-start}
+.gal figure{margin:0;cursor:zoom-in}
+.gal img{width:100%;height:auto;border-radius:6px;background:var(--bg)}
+.gal figcaption{font-size:13px;color:var(--mut);margin-top:6px;line-height:1.35}
+.wide{margin-top:10px}
+@media(max-width:820px){.proj{grid-template-columns:1fr}}
+@media(max-width:560px){.gal{flex-wrap:wrap}.gal figure{flex-basis:100%!important}}
+</style>
+<section class="graphics" id="graphics"><div class="wrap">
+  <div class="sec-head">
+    <h2><span class="u">Графіка та ілюстрація</span><span class="e">Graphic design &amp; illustration</span></h2>
+    <p><span class="u">Логотипи, пакування, плакати, візерунки та цифрові ілюстрації. Мокапи предметів і інтер’єрів згенеровано за допомогою ШІ, це позначено біля кожного.</span><span class="e">Logos, packaging, posters, patterns and digital illustration. Product and interior mockups were generated with AI and are marked as such.</span></p>
+  </div>
+  <div id="g-list"></div>
+</div></section>
+
+<style>
+.rest{background:var(--deep);color:#efeae0;padding:clamp(48px,7vw,96px) 0}
+.rest .sec-head p,.rest .note,.rest figcaption{color:#b8b0a1}
+.rest .proj{border-color:#2f2b22}
+.rest .meta li{background:#211e16;border-color:#3a3427;color:#efeae0}
+.rest .meta li.k{background:var(--gold);border-color:var(--gold);color:#17150f}
+.rest a{color:var(--gold)}
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:clamp(10px,2vw,24px);align-items:end}
+.ba figure{margin:0;cursor:zoom-in}
+.ba img{margin:0 auto;width:auto;height:auto;max-width:100%;max-height:min(70vh,620px)}
+.ba figcaption{text-align:center;font:700 13px Inter,sans-serif;color:#b8b0a1;margin-top:10px}
+.ba figure:last-child figcaption{color:var(--gold)}
+.rest .gal img{background:#211e16}
+</style>
+<section class="rest" id="restoration"><div class="wrap">
+  <div class="sec-head">
+    <h2><span class="u">Реставрація</span><span class="e">Restoration</span></h2>
+    <p><span class="u">Ікони та живопис XVIII–XIX століть, роботи виконано під час навчальної практики. Нижче також ліпнина та вітражі.</span><span class="e">18th–19th-century icons and paintings, completed during academic restoration practice. Followed by decorative plasterwork and stained glass.</span></p>
+  </div>
+  <div id="r-list"></div>
+</div></section>
+
+<style>
+.contacts{padding:clamp(48px,7vw,96px) 0;background:var(--acc);color:#fff}
+.contacts h2{font-size:clamp(32px,4.4vw,52px);margin-bottom:28px}
+.clist{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px}
+.clist a,.clist div{display:block;background:rgba(255,255,255,.12);border-radius:10px;padding:18px 20px;color:#fff;text-decoration:none}
+.clist small{display:block;font-size:13px;opacity:.8}
+.clist strong{font-size:20px;font-weight:700}
+.clist a:hover{background:rgba(255,255,255,.2)}
+footer{padding:22px 0;font-size:13px;color:var(--mut)}
+</style>
+<section class="contacts" id="contacts"><div class="wrap">
+  <h2><span class="u">Контакти</span><span class="e">Contact</span></h2>
+  <div class="clist">
+    <a href="https://t.me/alyyfsao"><small>Telegram</small><strong>@alyyfsao</strong></a>
+    <a href="mailto:xseniakr@gmail.com"><small>Email</small><strong>xseniakr@gmail.com</strong></a>
+    <div><small><span class="u">Місто</span><span class="e">Location</span></small><strong><span class="u">Львів, віддалено або гібрид</span><span class="e">Lviv, remote or hybrid</span></strong></div>
+  </div>
+</div></section>
+<footer><div class="wrap">© 2026 <span class="u">Ксенія Косарчин</span><span class="e">Kseniia Kosarchyn</span></div></footer>
+
+<style>
+dialog{border:0;padding:0;background:transparent;max-width:96vw;max-height:94vh}
+dialog::backdrop{background:rgba(10,10,10,.88)}
+dialog img{max-width:96vw;max-height:88vh;object-fit:contain;border-radius:4px}
+dialog p{color:#ddd;text-align:center;margin:8px 0 0;font-size:14px}
+dialog button{position:fixed;top:12px;right:12px;width:44px;height:44px;border-radius:99px;border:0;background:#fff;color:#111;font-size:22px;cursor:pointer}
+@media print{header,dialog,.btns{display:none!important}section{break-inside:auto}.ux,.graphics,.rest{break-before:page}.stage{break-inside:avoid}.gal figure:only-child{flex:0 1 auto!important;width:min(100%,560px)}.proj{break-inside:avoid}.hero{padding-top:0}html{scroll-behavior:auto}}
+</style>
+<dialog id="lb"><button id="lb-x" aria-label="Close">×</button><img id="lb-i" alt=""><p id="lb-c"></p></dialog>
+
+<script>
+{
+const S={revenge_soldier:[864,1152],revenge_bag:[1152,864],revenge_figma:[2000,1316],mychoice_metro:[864,1152],geisha:[792,612],koto:[864,1152],visk_char:[1001,1001],visk_label:[1024,1024],visk_jar:[864,1152],iso_dark:[1024,1024],iso_light:[1024,1024],if_logo:[413,374],if_cards:[1248,832],if_box:[1248,832],doodle:[1229,1280],doodle_tote:[1169,1280],doodle_tee:[864,1152],icon_green:[904,1280],icon_interior:[864,1152],portrait:[894,1280],portrait_interior:[864,1152],cross:[1000,1000],rosette:[1280,960],rosette_parts:[964,1280],vitrage1:[960,1280],vitrage2:[960,1280],bog_before:[503,1222],bog_after:[550,1226],angel_before:[307,1129],angel_after:[353,1255],chr_before:[659,819],chr_after:[945,1096],mag_before:[752,926],mag_after:[832,1032],sgraffito:[540,550]};
+const EXT={mt_mob_light:'webp',mt_mob_dark:'webp',bog_before:'webp',angel_before:'webp',angel_after:'webp',chr_before:'webp',chr_after:'webp',mag_before:'webp'};
+const src=k=>`img/${k}.${EXT[k]||'jpg'}`;
+const T=(u,e)=>`<span class="u">${u}</span><span class="e">${e}</span>`;
+const AI=T('Мокап, згенеровано ШІ','AI-generated mockup');
+const fig=([k,cu,ce])=>{const [w,h]=S[k];return `<figure style="flex:${(w/h).toFixed(3)} 1 0" data-k="${k}"><img src="${src(k)}" width="${w}" height="${h}" loading="lazy" alt="${ce||''}">${cu?`<figcaption>${T(cu,ce)}</figcaption>`:''}</figure>`};
+const gal=rows=>rows.map(r=>`<div class="gal${rows.indexOf(r)?' wide':''}">${r.map(fig).join('')}</div>`).join('');
+const tags=(k,list)=>`<ul class="meta"><li class="k">${k}</li>${list.map(t=>`<li>${t}</li>`).join('')}</ul>`;
+const OWN=T('Власний проєкт','Personal project');
+
+const G=[
+ {t:'Revenge Support / Team / Group',k:T('Реальні замовники','Client work'),tg:['Figma',T('Волонтерськи','Pro bono')],
+  d:T('Набір нашивок для Revenge Support, Revenge Team і Revenge Group, виконаний волонтерськи. Співавторство: переробка попереднього дизайну. У Figma пройшли дві ітерації форм і кольорів, потім фінальні макети й файли для друку.','A set of patches for Revenge Support, Revenge Team and Revenge Group, made pro bono. Co-authored: a redesign of an earlier version. In Figma the work went through two iterations of shapes and colours, then final layouts and print-ready files.'),
+  x:`<p><a href="https://www.figma.com/design/rN8RmwFw5ZoVbpUkxEKzOp/Revenge?node-id=0-1&t=jD9guCDNWPRpJm7B-1">${T('Відкрити файл у Figma →','Open the Figma file →')}</a></p>`,
+  g:[[['revenge_bag','Готові нашивки','Finished patches'],['revenge_soldier','Нашивки на формі','Patches on a uniform']],[['revenge_figma','Процес у Figma: ітерації, фінал, друк','Figma process: iterations, final, print']]]},
+ {t:'IF Ceramics',k:OWN,tg:['Illustrator',T('Логотип','Logo'),T('Айдентика','Identity')],
+  d:T('Логотип бренду керамічної сантехніки та його застосування на візитках і пакуванні. Ім’я та контакти на візитках умовні.','A logo for a ceramic sanitaryware brand, applied to business cards and packaging. Names and contact details on the cards are placeholders.'),
+  n:AI,g:[[['if_logo','Знак','Logo mark'],['if_cards','Візитки, мокап ШІ','Business cards, AI mockup'],['if_box','Пакування, мокап ШІ','Packaging, AI mockup']]]},
+ {t:T('ВІСК для вусів','ВІСК mustache wax'),k:OWN,tg:['Illustrator',T('Пакування','Packaging'),T('Персонаж','Character')],
+  d:T('Персонаж, візерунок з вусів, етикетка та банка для воску для вусів.','A character, a mustache pattern, a label and a tin for a mustache wax.'),
+  g:[[['visk_char','Персонаж','Character'],['visk_label','Етикетка','Label'],['visk_jar','Банка, мокап ШІ','Tin, AI mockup']]]},
+ {t:T('Дудл-візерунок','Doodle pattern'),k:OWN,tg:['Procreate',T('Візерунок','Pattern')],
+  d:T('Авторський візерунок у власному стилі та варіанти його нанесення на торбу й футболку.','An original pattern in my own style, shown on a tote bag and a T-shirt.'),
+  g:[[['doodle','Візерунок','Pattern'],['doodle_tote','Торба, мокап ШІ','Tote, AI mockup'],['doodle_tee','Футболка, мокап ШІ','T-shirt, AI mockup']]]},
+ {t:T('Візерунок хрестиком','Cross-stitch pattern'),k:OWN,tg:['Illustrator',T('Друк на одязі','Apparel print')],
+  d:T('Власний візерунок, натхненний вишиванками, для друку на спині чорної футболки.','An original pattern inspired by Ukrainian embroidery, designed to be printed on the back of a black T-shirt.'),
+  g:[[['cross','','']]]},
+ {t:'My Choice / My Longevity',k:OWN,tg:['Illustrator',T('Плакат','Poster')],
+  d:T('Плакат на екологічну тему: лінійна рука й паросток.','An environmental poster: a line-drawn hand and a sprout.'),
+  g:[[['mychoice_metro','Плакат у метро, мокап ШІ','Subway poster, AI mockup']]]},
+ {t:T('Гейша і плакат KOTO','Geisha and KOTO poster'),k:OWN,tg:['Illustrator',T('Ілюстрація','Illustration'),T('Плакат','Poster')],
+  d:T('Векторна ілюстрація гейші та афіша KOTO на її основі.','A vector geisha illustration and the KOTO poster built around it.'),
+  g:[[['geisha','Ілюстрація','Illustration'],['koto','Плакат','Poster']]]},
+ {t:T('Ізометричний персонаж','Isometric character'),k:OWN,tg:['Illustrator',T('Ілюстрація','Illustration')],
+  d:T('Ізометрична ілюстрація: персонаж на острові з водоспадом, дві колірні версії.','An isometric illustration of a character on an island with a waterfall, in two colour versions.'),
+  g:[[['iso_dark','',''],['iso_light','','']]]},
+ {t:T('Зелена ікона','Green icon'),k:OWN,tg:['Procreate',T('Цифровий живопис','Digital painting')],
+  d:T('Цифрова ілюстрація-ікона в зелених тонах з абстрактними деталями.','A digital icon-style illustration in green tones with abstract details.'),
+  g:[[['icon_green','',''],['icon_interior','В інтер’єрі, мокап ШІ','In an interior, AI mockup']]]},
+ {t:T('Портрет','Portrait'),k:OWN,tg:['Procreate',T('Цифровий живопис','Digital painting')],
+  d:T('Цифровий живописний портрет дівчини.','A digital painted portrait of a young woman.'),
+  g:[[['portrait','',''],['portrait_interior','В інтер’єрі, мокап ШІ','In an interior, AI mockup']]]},
+];
+const PR=T('Навчальна практика','Academic practice');
+const R=[
+ {t:T('Богородиця з Дитям','Virgin and Child'),k:PR,tg:[T('XIX ст.','19th c.'),T('Олія, полотно','Oil on canvas'),T('≈180 × 80 см','≈180 × 80 cm'),T('Львів','Lviv')],
+  d:T('Реставрація живопису на полотні.','Restoration of a painting on canvas.'),ba:['bog_before','bog_after']},
+ {t:T('Дияконські врата','Deacon’s Doors'),k:PR,tg:[T('XVIII ст.','18th c.'),T('Дерево, поліхромія','Polychrome wood'),T('Консервація','Conservation')],
+  d:T('Повна консервація: розкриття живопису з-під суцільного шару забруднень.','Full conservation: revealing the painting from under a continuous layer of dirt.'),ba:['angel_before','angel_after'],aft:T('Після консервації','After conservation')},
+ {t:T('Христос на престолі з Тайною вечерею','Christ Enthroned with the Last Supper'),k:PR,tg:[T('XIX ст.','19th c.'),T('Дерево','Wood'),T('Повна реставрація','Full restoration')],
+  d:T('Повна реставрація ікони разом із дерев’яним обрамленням з колонами.','Full restoration of the icon together with its wooden frame with columns.'),ba:['chr_before','chr_after']},
+ {t:T('Свята Марія Магдалина','Saint Mary Magdalene'),k:PR,tg:[T('XIX ст.','19th c.'),T('Полотно','Canvas'),T('Повна реставрація','Full restoration')],
+  d:T('Повна реставрація живопису на полотні.','Full restoration of a painting on canvas.'),ba:['mag_before','mag_after']},
+ {t:T('Ліпна розета','Plaster ceiling rosette'),k:T('На замовлення','Commission'),tg:[T('Точна копія','Exact replica')],
+  d:T('Створення точної копії розети для стелі.','Making an exact replica of a ceiling rosette.'),
+  g:[[['rosette','Зібрана розета','Assembled rosette'],['rosette_parts','Окремі елементи','Separate elements']]]},
+ {t:T('Вітражі','Stained glass'),k:T('Розпис ликів','Face painting'),tg:[T('Фарби під випал','Kiln-fired paint')],
+  d:T('Розпис ликів на вітражах фарбами під випал.','Painting the faces on stained-glass windows with kiln-fired paint.'),
+  g:[[['vitrage1','',''],['vitrage2','','']]]},
+ {t:T('Серафим','Seraph'),k:T('Холодна енкаустика','Cold encaustic'),tg:[],
+  d:T('Образ серафима, виконаний у техніці холодної енкаустики.','An image of a seraph painted in the cold encaustic technique.'),
+  g:[[['sgraffito','','']]]},
+];
+const ba=(p)=>{const [b,a]=p.ba;return `<div class="ba"><figure data-k="${b}"><img src="${src(b)}" width="${S[b][0]}" height="${S[b][1]}" loading="lazy" alt="Before"><figcaption>${T('До','Before')}</figcaption></figure><figure data-k="${a}"><img src="${src(a)}" width="${S[a][0]}" height="${S[a][1]}" loading="lazy" alt="After"><figcaption>${p.aft||T('Після','After')}</figcaption></figure></div>`};
+const card=p=>`<article class="proj"><div><h3>${p.t}</h3>${tags(p.k,p.tg)}<p>${p.d}</p>${p.x||''}${p.n?`<p class="note">${p.n}</p>`:''}</div><div>${p.ba?ba(p):gal(p.g)}</div></article>`;
+document.getElementById('g-list').innerHTML=G.map(card).join('');
+document.getElementById('r-list').innerHTML=R.map(card).join('');
+
+const root=document.documentElement;
+const setL=(l,save)=>{root.dataset.l=l;root.lang=l;document.getElementById('b-uk').setAttribute('aria-pressed',l==='uk');document.getElementById('b-en').setAttribute('aria-pressed',l==='en');
+  if(save){try{localStorage.setItem('pf-lang',l)}catch(e){}try{history.replaceState(null,'','#'+l)}catch(e){}}};
+const h=location.hash.slice(1);let st=null;try{st=localStorage.getItem('pf-lang')}catch(e){}
+setL(h==='en'||h==='uk'?h:(st||'uk'),false);
+document.getElementById('b-uk').onclick=()=>setL('uk',true);
+document.getElementById('b-en').onclick=()=>setL('en',true);
+addEventListener('hashchange',()=>{const x=location.hash.slice(1);if(x==='en'||x==='uk')setL(x,false)});
+
+const lb=document.getElementById('lb'),li=document.getElementById('lb-i'),lc=document.getElementById('lb-c');
+document.addEventListener('click',e=>{const f=e.target.closest('figure[data-k]');if(!f)return;li.src=src(f.dataset.k);const c=f.querySelector('figcaption');lc.innerHTML=c?c.innerHTML:'';try{lb.showModal()}catch(err){}});
+document.getElementById('lb-x').onclick=()=>lb.close();
+lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
+}
+</script>
+</body>
+</html>
